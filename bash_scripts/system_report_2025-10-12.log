@@ -1,0 +1,26 @@
+Todays date and is Sun Oct 12 03:41:46 PM CEST 2025
+Uptime:
+ 15:41:46 up 1 day,  4:57,  2 users,  load average: 0.01, 0.02, 0.00
+
+Memory:
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.6Gi       9.9Gi       214Mi       4.5Gi        13Gi
+Swap:          4.0Gi          0B       4.0Gi
+
+Disk usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.6G  2.6M  1.6G   1% /run
+/dev/nvme0n1p5  122G   12G  104G  11% /
+tmpfs           7.7G  8.0K  7.7G   1% /dev/shm
+tmpfs           5.0M   12K  5.0M   1% /run/lock
+efivarfs        374K  279K   91K  76% /sys/firmware/efi/efivars
+/dev/nvme0n1p1  496M   60M  437M  12% /boot/efi
+tmpfs           1.6G  148K  1.6G   1% /run/user/1000
+
+Top 5 processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+baranekm    2137  0.1  1.9 5189064 308456 ?      Ssl  Oct11   3:03 /usr/bin/gnome-shell
+baranekm    3213  0.0  0.5 560660 93024 ?        Sl   Oct11   0:00 /usr/bin/Xwayland :0 -rootless -noreset -accessx -core -auth /run/user/1000/.mutter-Xwaylandauth.S5E9D3 -listenfd 4 -listenfd 5 -displayfd 6 -initfd 7 -byteswappedclients
+baranekm    3255  0.0  0.5 1019916 88096 ?       Sl   Oct11   0:00 /usr/libexec/mutter-x11-frames
+baranekm    3223  0.0  0.5 792188 84252 ?        Ssl  Oct11   0:00 /usr/libexec/gsd-xsettings
+baranekm    2393  0.0  0.3 823792 62476 ?        Sl   Oct11   0:00 /usr/libexec/evolution-data-server/evolution-alarm-notify
