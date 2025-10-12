@@ -18,5 +18,14 @@ echo -e "\nDisk usage:" >> $output
 df -h >> $output
 echo -e "\nTop 5 processes:" >> $output
 ps aux --sort=-%mem | head -6 >> $output
+
+# New test feature 
+ping -c 1 8.8.8.8 >/dev/null 2>&1
+if [ $? -eq 0 ]; then
+  echo "Internet is reachable"
+else
+  echo "No internet"
+fi
+
 echo "Report saved to $output"
 
