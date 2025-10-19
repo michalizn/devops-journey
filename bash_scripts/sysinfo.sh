@@ -7,6 +7,8 @@
 #	•	Lists top 5 running processes
 #	•	Saves output to a log file
 
+echo "=== LOGGING FEATURE ENABLED ==="
+
 output="system_report_$(date +%F).log"
 echo "System report"
 echo "Todays date and is $(date)" >> $output
