@@ -1,1 +1,1 @@
-Hello from both branches
+Final resolved conflict for both branches
