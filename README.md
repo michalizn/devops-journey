@@ -35,3 +35,4 @@ git branch -d branch_name
 Undo last commit (local)
 git reset --soft HEAD~1
 
+# Dev environment update
